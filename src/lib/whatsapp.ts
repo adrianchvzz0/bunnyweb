@@ -5,7 +5,7 @@
  * ("quiero cotizar una tienda") y tú sabes de qué te habla antes de contestar.
  */
 
-export const WHATSAPP_NUMBER = "528187097029";
+export const WHATSAPP_NUMBER = "528134536697";
 
 export const waLink = (message: string) =>
     `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
@@ -21,5 +21,8 @@ export const WA = {
     ),
     opticas: waLink(
         "Hola Adrián, tengo una óptica y quiero ver cómo se vería nuestro catálogo en línea.",
+    ),
+    citas: waLink(
+        "Hola Adrián, tengo una clínica y quiero agendar la demo de 15 minutos de Citas.",
     ),
 };
